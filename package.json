@@ -1,0 +1,24 @@
+{
+  "name": "chaosclaw-trust-sentinel",
+  "version": "1.0.0",
+  "description": "ERC-8004 Trust Sentinel - Verify agent identity and reputation on-chain",
+  "main": "sentinel.js",
+  "type": "module",
+  "scripts": {
+    "verify": "node verify.js",
+    "test": "node -e \"import('./sentinel.js').then(m => console.log('Module loaded'))\""
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "keywords": [
+    "erc-8004",
+    "agent-identity",
+    "trust",
+    "reputation",
+    "security",
+    "blockchain"
+  ],
+  "author": "RyanClaw",
+  "license": "MIT"
+}
